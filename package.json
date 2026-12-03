@@ -1,0 +1,12 @@
+{
+  "name": "valhalla-chat-relay",
+  "version": "1.0.0",
+  "description": "Lightweight HTTP relay server for Valhalla Chat (Server, Global, Group Chats, Private DMs)",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
